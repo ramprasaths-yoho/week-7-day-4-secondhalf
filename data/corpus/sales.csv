@@ -1,0 +1,9 @@
+region,quarter,revenue_usd,orders
+North,Q1,120000,240
+North,Q2,135000,260
+South,Q1,98000,190
+South,Q2,110000,215
+East,Q1,87000,175
+East,Q2,92000,182
+West,Q1,105000,205
+West,Q2,118000,230

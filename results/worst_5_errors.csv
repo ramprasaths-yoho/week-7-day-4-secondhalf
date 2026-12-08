@@ -1,0 +1,6 @@
+id,question,expected_answer,answer,failure_type,sources
+Q03,What is the name of the portal support team?,Knowledge Operations,The Acme Knowledge Portal is an internal platform for searching company documents.,generation failure,handbook.md;policies.md
+Q05,How do employees sign in to the portal?,They sign in with their company email address.,Employees sign in with their company email address.,generation failure,handbook.md;policies.md
+Q06,Which document formats does the portal index?,"Markdown, PDF, and CSV.",A user should contact Knowledge Operations when a document is missing after the next scheduled index refresh.,generation failure,handbook.md;policies.md
+Q07,Who must approve a document before it becomes searchable?,The document owner.,A document owner must approve a document before it becomes searchable.,generation failure,handbook.md;policies.md
+Q12,Which email address should be used to report a suspected data exposure?,security@example.com,A suspected data exposure must be reported to the security team immediately.,generation failure,policies.md;handbook.md

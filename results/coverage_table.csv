@@ -1,0 +1,8 @@
+question_type,difficulty,count
+multi_chunk,hard,2
+multi_chunk,medium,4
+simple_fact,easy,9
+simple_fact,medium,3
+table_csv,easy,2
+table_csv,medium,2
+unanswerable,medium,3
